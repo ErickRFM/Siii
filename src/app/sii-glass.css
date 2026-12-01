@@ -655,3 +655,4 @@ html[data-sii-theme="light"] .sii-app.sii-ui .siii-topbar-notices{background:rgb
 :root{--success:160 74% 25%}
 html[data-sii-theme=dark]{--success:157 56% 62%}
 html[data-sii-theme] #siii-personal .siii-student-aside>section#avisos{background:var(--solid-panel)!important;backdrop-filter:none!important}
+html[data-sii-theme] body #siii-personal [data-sidebar=sidebar]{background:var(--solid-side)!important;color:var(--solid-text)!important;border:1px solid var(--solid-edge)!important;box-shadow:none!important;backdrop-filter:none!important}
