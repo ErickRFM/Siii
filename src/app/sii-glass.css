@@ -652,3 +652,6 @@ html[data-sii-theme="light"] .sii-app.sii-ui .siii-topbar-notices{background:rgb
 .sii-app.sii-ui .sii-security-workspace :is(.sii-security-card,.sii-security-aside) :is(input,select){max-width:100%;min-height:40px;border-radius:9px}
 .sii-app.sii-ui .sii-security-workspace :is(.sii-security-card,.sii-security-aside) :is(button,[type=submit]){min-height:38px;border-radius:9px}
 @media(max-width:850px){.sii-app.sii-ui .sii-security-workspace .sii-security-layout{display:grid;grid-template-columns:minmax(0,1fr)}.sii-app.sii-ui .sii-security-workspace .sii-security-secondary{grid-template-columns:minmax(0,1fr)}}
+:root{--success:160 74% 25%}
+html[data-sii-theme=dark]{--success:157 56% 62%}
+html[data-sii-theme] #siii-personal .siii-student-aside>section#avisos{background:var(--solid-panel)!important;backdrop-filter:none!important}
